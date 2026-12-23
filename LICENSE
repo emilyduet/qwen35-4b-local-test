@@ -1,0 +1,12 @@
+Copyright (c) 2026 EmilyDuet
+
+Unless noted below, everything in this repository is licensed under the
+Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0).
+
+Legal code: https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+Please credit "EmilyDuet" and link to https://github.com/emilyduet/qwen35-4b-local-test
+Commercial use is not permitted without permission.
+
+The model itself is not included and has its own license (Apache-2.0):
+https://huggingface.co/Qwen/Qwen3.5-4B
